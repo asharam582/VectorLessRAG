@@ -1,0 +1,8 @@
+# Vector-Based RAG Requirements
+python-dotenv>=1.0.0
+ollama>=0.1.0
+faiss-cpu>=1.7.4
+PyPDF2>=4.0.0
+numpy>=1.21.0
+requests>=2.28.0
+openai>=1.0.0
